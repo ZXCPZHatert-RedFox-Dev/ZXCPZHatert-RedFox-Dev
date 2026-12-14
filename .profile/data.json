@@ -1,21 +1,25 @@
 {
- "key": "8eda08b8",
+ "key": "f2e825bc",
  "stars": 1,
- "contributions": 493,
- "repos": 8,
+ "contributions": 500,
+ "repos": 9,
  "followers": 0,
  "languages": [
+  [
+   "C",
+   912142532
+  ],
   [
    "Java",
    80763362
   ],
   [
    "C++",
-   28743000
+   28978662
   ],
   [
-   "C",
-   12986140
+   "Assembly",
+   9398917
   ],
   [
    "Kotlin",
@@ -23,15 +27,11 @@
   ],
   [
    "Python",
-   759884
+   1940622
   ],
   [
-   "CMake",
-   128111
-  ],
-  [
-   "GLSL",
-   82551
+   "Perl",
+   1183930
   ]
  ],
  "days": [
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 0,
+    "c": 7,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 7
  },
  "pins": [],
@@ -136,6 +140,15 @@
    "fork": false,
    "stars": 1,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_motorola_cuscoi",
+   "url": "https://github.com/ZXCPZHatert-RedFox-Dev/android_kernel_motorola_cuscoi",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
    "topics": []
   },
   {
