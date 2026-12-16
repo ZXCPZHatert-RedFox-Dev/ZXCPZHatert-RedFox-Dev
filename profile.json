@@ -130,12 +130,12 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "Red-Fox_RECOVERYRMX3624",
+      "RedFox-Recovery-cuscoi",
+      "ZXCPZHatert-RedFox-Dev",
+      "android_kernel_motorola_cuscoi",
+      "RedFox-VoltageOS-A17-microG-GSI",
       "RedFox-Flasher",
-      "RedFox-GKI-Kernel-Tecno-LI6",
-      "RMX3624-GKI-5.4-Kernel",
-      "RedFox-Manager",
-      "RedFoxGram"
+      "RedFox-Manager"
     ],
     "overrides": {
       "Red-Fox_RECOVERYRMX3624": {
@@ -164,7 +164,7 @@
       }
     },
     "empty": "Описания пока нет.",
-    "fork": "Fork"
+    "fork": ""
   },
   "stats": {
     "title": "Активность на GitHub",
