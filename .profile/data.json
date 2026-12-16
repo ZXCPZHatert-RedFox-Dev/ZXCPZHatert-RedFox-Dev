@@ -1,8 +1,8 @@
 {
- "key": "934a0d94",
+ "key": "54a36de3",
  "stars": 1,
- "contributions": 539,
- "repos": 11,
+ "contributions": 547,
+ "repos": 12,
  "followers": 0,
  "languages": [
   [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 15,
     "day": 16,
     "today": true
    },
@@ -151,13 +151,37 @@
    "topics": []
   },
   {
+   "name": "RedFox-Moto-Tweaks",
+   "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RedFox-Moto-Tweaks",
+   "text": "KernelSU Next systemless module for Motorola Edge 50 Fusion (cuscoi): 144Hz unlock, adblock hosts & Play Integrity props",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "144hz",
+    "adblock",
+    "cuscoi",
+    "kernelsu-next",
+    "magisk-module",
+    "motorola-edge-50-fusion"
+   ]
+  },
+  {
    "name": "RedFox-VoltageOS-A17-microG-GSI",
    "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RedFox-VoltageOS-A17-microG-GSI",
    "text": "Vanilla EXT4 GSI + microG & Play Store for DSU Sideloader (Motorola Edge 50 Fusion / arm64_ab)",
    "fork": true,
    "stars": 0,
    "language": "Shell",
-   "topics": []
+   "topics": [
+    "cuscoi",
+    "gsi",
+    "microg",
+    "motorola-edge-50-fusion",
+    "treble",
+    "voltageos",
+    "dsu-sideloader"
+   ]
   },
   {
    "name": "RedFox-Recovery-cuscoi",
@@ -166,7 +190,14 @@
    "fork": false,
    "stars": 0,
    "language": "Makefile",
-   "topics": []
+   "topics": [
+    "cuscoi",
+    "custom-recovery",
+    "motorola-edge-50-fusion",
+    "orangefox",
+    "sm7435",
+    "twrp"
+   ]
   },
   {
    "name": "android_kernel_motorola_cuscoi",
@@ -175,7 +206,15 @@
    "fork": false,
    "stars": 0,
    "language": "C",
-   "topics": []
+   "topics": [
+    "android-kernel",
+    "anykernel3",
+    "cuscoi",
+    "gki-kernel",
+    "kernelsu-next",
+    "sm7435",
+    "motorola-edge-50-fusion"
+   ]
   },
   {
    "name": "ZXCPZHatert-RedFox-Dev",
@@ -198,11 +237,18 @@
   {
    "name": "RedFox-Flasher",
    "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RedFox-Flasher",
-   "text": "Interactive CLI flasher, backup & telemetry tool for Realme C33 (RMX3624) on Arch Linux",
+   "text": "Interactive CLI flasher, 5-partition backup & ADB toolkit for Motorola Edge 50 Fusion (cuscoi) on Linux",
    "fork": false,
    "stars": 0,
    "language": "Shell",
-   "topics": []
+   "topics": [
+    "adb",
+    "cuscoi",
+    "custom-recovery",
+    "fastboot",
+    "kernelsu-next",
+    "motorola-edge-50-fusion"
+   ]
   },
   {
    "name": "RedFox-GKI-Kernel-Tecno-LI6",
