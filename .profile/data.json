@@ -1,7 +1,7 @@
 {
- "key": "e9f813a6",
+ "key": "934a0d94",
  "stars": 1,
- "contributions": 538,
+ "contributions": 539,
  "repos": 11,
  "followers": 0,
  "languages": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 7,
     "day": 16,
     "today": true
    },
@@ -153,7 +153,7 @@
   {
    "name": "RedFox-VoltageOS-A17-microG-GSI",
    "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RedFox-VoltageOS-A17-microG-GSI",
-   "text": "",
+   "text": "Vanilla EXT4 GSI + microG & Play Store for DSU Sideloader (Motorola Edge 50 Fusion / arm64_ab)",
    "fork": true,
    "stars": 0,
    "language": "Shell",
@@ -162,7 +162,7 @@
   {
    "name": "RedFox-Recovery-cuscoi",
    "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RedFox-Recovery-cuscoi",
-   "text": "",
+   "text": "RedFox Custom Recovery 12.1 (with Chromium browser) for Motorola Edge 50 Fusion (cuscoi)",
    "fork": false,
    "stars": 0,
    "language": "Makefile",
@@ -171,7 +171,7 @@
   {
    "name": "android_kernel_motorola_cuscoi",
    "url": "https://github.com/ZXCPZHatert-RedFox-Dev/android_kernel_motorola_cuscoi",
-   "text": "",
+   "text": "GKI Kernel + KernelSU Next for Motorola Edge 50 Fusion (cuscoi, SM7435)",
    "fork": false,
    "stars": 0,
    "language": "C",
