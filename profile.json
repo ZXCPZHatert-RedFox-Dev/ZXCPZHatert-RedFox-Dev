@@ -19,68 +19,64 @@
   ],
   "hidden": [],
   "hero": {
-    "greeting": "Привет, я Developer",
-    "name": "ZXCPZHatert-RedFox-Dev",
-    "subtitle": "Android Kernel & Recovery Developer | Экосистема RedFox (GKI Kernels, Recovery, Manager, Flasher) для Realme RMX3624, Tecno LI6 и других кру",
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
-    "avatarShape": "flower",
+    "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "star",
-        "label": "C > C++ > Java > Python > Arch Linux > Android"
+        "icon": "location_on",
+        "label": "Earth"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
       }
     ]
   },
   "about": {
-    "title": "Обо мне",
+    "title": "About me",
     "items": [
       {
+        "icon": "person",
+        "label": "Developer and designer"
+      },
+      {
         "icon": "code",
-        "label": "Создатель экосистемы RedFox (Kernel, Recovery, Flasher, Gram"
+        "label": "Mostly frontend"
       },
       {
         "icon": "palette",
-        "label": "Обожаю Material Design · Работаю в Arch Linux · Устройства: Realme RMX3624 & Tecno Li6"
-      },
-      {
-        "icon": "favorite",
-        "label": "Android Kernel & Custom Recovery Developer · Превращаю идеи в крутые проекты · Экспериментирую с системой и создаю крутые разработки для Android"
+        "label": "Into Material Design"
       }
     ]
   },
   "stack": {
-    "title": "Стек",
+    "title": "Tech stack",
     "groups": [
       {
         "title": "Main",
         "items": [
           {
-            "icon": "brand:cplusplus",
-            "label": "C"
+            "icon": "brand:typescript",
+            "label": "TypeScript"
           },
           {
-            "icon": "brand:cplusplusbuilder",
-            "label": "C++"
-          },
-          {
-            "icon": "brand:javascript",
-            "label": "Java"
-          },
-          {
-            "icon": "brand:kotlin",
-            "label": "Kotlin"
+            "icon": "brand:react",
+            "label": "React"
           },
           {
             "icon": "brand:python",
             "label": "Python"
           },
           {
-            "icon": "brand:gnubash",
-            "label": "Bash"
+            "icon": "brand:go",
+            "label": "Go"
           },
           {
-            "icon": "brand:nushell",
-            "label": "Shell"
+            "icon": "brand:clickup",
+            "label": "cli11"
           }
         ]
       },
@@ -92,123 +88,71 @@
             "label": "Git"
           },
           {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
             "icon": "brand:githubactions",
             "label": "GitHub Actions"
-          },
-          {
-            "icon": "terminal_2",
-            "label": "QuickShell"
-          },
-          {
-            "icon": "brand:archlinux",
-            "label": "Arch Linux"
-          },
-          {
-            "icon": "brand:android",
-            "label": "Android"
-          },
-          {
-            "icon": "window",
-            "label": "Windows"
-          },
-          {
-            "icon": "brand:llvm",
-            "label": "Clang"
-          },
-          {
-            "icon": "brand:llvm",
-            "label": "LLVM"
-          },
-          {
-            "icon": "brand:gradle",
-            "label": "Gradle"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "RedFox-Recovery-cuscoi",
-      "ZXCPZHatert-RedFox-Dev",
-      "android_kernel_motorola_cuscoi",
-      "RedFox-VoltageOS-A17-microG-GSI",
-      "RedFox-Flasher",
-      "RedFox-Manager"
-    ],
-    "overrides": {
-      "Red-Fox_RECOVERYRMX3624": {
-        "icon": "android",
-        "shape": "cookie"
-      },
-      "RedFox-Flasher": {
-        "icon": "brand:gnubash",
-        "shape": "clover"
-      },
-      "RedFox-GKI-Kernel-Tecno-LI6": {
-        "icon": "brand:linux",
-        "shape": "gem"
-      },
-      "RMX3624-GKI-5.4-Kernel": {
-        "icon": "brand:archlinux",
-        "shape": "sunny"
-      },
-      "RedFox-Manager": {
-        "icon": "brand:android",
-        "shape": "flower"
-      },
-      "RedFoxGram": {
-        "icon": "brand:telegram",
-        "shape": "cookie12"
-      }
-    },
-    "empty": "Описания пока нет.",
-    "fork": ""
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
   },
   "stats": {
-    "title": "Активность на GitHub",
-    "stars": "Звёзд получено",
-    "contributions": "Вкладов за год",
-    "repos": "Публичных репо",
-    "followers": "Подписчиков",
-    "calendar": "Последние 21 день",
-    "weekdays": "ВПВСЧПС",
-    "languages": "Языки в моих репозиториях",
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
     "showLanguages": true
   },
   "streak": {
-    "title": "Серия",
-    "current": "Текущая серия",
-    "longest": "Рекорд за год",
-    "days": "дн."
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
   },
   "socials": {
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/ZXCPZHRTU"
+        "url": "https://t.me/"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/users/1089842229838876702"
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
       }
     ],
-    "variant": "icon",
-    "fill": "outlined",
+    "variant": "chip",
+    "fill": "tonal",
     "card": true
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "Мой сайт",
+        "label": "My website",
         "url": "https://example.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
-        "label": "Все репозитории",
+        "label": "All repositories",
         "url": "",
         "style": "tonal"
       }
