@@ -1,5 +1,5 @@
 {
- "key": "e897e0d",
+ "key": "735c8252",
  "stars": 1,
  "contributions": 550,
  "repos": 13,
@@ -130,20 +130,11 @@
  "pins": [],
  "all": [
   {
-   "name": "RedFoxGram",
-   "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RedFoxGram",
-   "text": "🦊 Custom Open-Source Android Telegram Client based on exteraGram with RedFox Material Design",
-   "fork": false,
-   "stars": 1,
-   "language": "Java",
-   "topics": []
-  },
-  {
    "name": "RedFox-postmarketOS-cuscoi",
    "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RedFox-postmarketOS-cuscoi",
    "text": "Cloud postmarketOS (Alpine Linux, kernel 6.6.118) builds for Motorola Edge 50 Fusion (cuscoi) based on Programivan port",
    "fork": true,
-   "stars": 0,
+   "stars": 1,
    "language": "Shell",
    "topics": [
     "alpine-linux",
@@ -153,6 +144,15 @@
     "postmarketos",
     "sm7435"
    ]
+  },
+  {
+   "name": "RedFoxGram",
+   "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RedFoxGram",
+   "text": "🦊 Custom Open-Source Android Telegram Client based on exteraGram with RedFox Material Design",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
   },
   {
    "name": "RedFox-Moto-Tweaks",
