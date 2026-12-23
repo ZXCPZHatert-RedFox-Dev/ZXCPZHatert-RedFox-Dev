@@ -1,5 +1,5 @@
 {
- "key": "8f38d379",
+ "key": "1263b3f0",
  "stars": 1,
  "contributions": 551,
  "repos": 14,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "C",
-   1912485297
+   1912485305
   ],
   [
    "Java",
@@ -123,9 +123,13 @@
    {
     "c": 1,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
