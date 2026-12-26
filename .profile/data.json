@@ -1,5 +1,5 @@
 {
- "key": "462bf497",
+ "key": "34620cbb",
  "stars": 1,
  "contributions": 441,
  "repos": 14,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "C",
-   1912466411
+   1960915672
   ],
   [
    "Java",
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   3169074
+   3191770
   ],
   [
    "Kotlin",
@@ -138,9 +138,13 @@
    {
     "c": 2,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
